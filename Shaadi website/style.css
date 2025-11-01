@@ -1,0 +1,240 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.container{
+    border:none;
+    height: 10vh;
+    width: 100%;
+    display: flex;
+    justify-content: right;
+    align-items: center;
+}
+
+
+.logo{
+    border: none;
+    height: 100%;
+    width: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.logo img{
+    height: 100%;
+    width: 200px;
+}
+.img img{
+    height: 100vh;
+    width: 100%;
+}
+.img{
+    position: relative;
+    display: inline-block;
+    width: 100%;
+}
+.hero-text {
+    position: absolute;
+    bottom: 50px;
+    left: 50%; 
+    transform: translateX(-50%); 
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    text-shadow: 2px 2px 5px black;
+    text-align: center; 
+}
+
+.img h1, h6 {
+    text-align: center;
+}
+
+.hero-text a.f1 {
+    display: inline-block;
+    margin: 20px auto; 
+    padding: 2vh 2vw;
+    background: rgb(18, 158, 197);
+    color: white;
+    font-size: large;
+    border-radius: 50px;
+    text-decoration: none;
+    border: solid 1px black;
+}
+
+marquee {
+    display: block;
+    margin-top: 10px;
+    color: #fff;
+}
+
+
+.links {
+    border:none;
+    height: 100%;
+    width: 70%;
+    display: flex;
+    justify-content: center;  
+}
+
+.links ul {
+    display: flex;              
+    list-style: none;           
+    margin: 0;
+    padding: 30px;
+    gap: 20px;                  
+}
+
+.links li a {
+    text-decoration: none;
+    color: black;
+}
+.links .btn{
+   padding: 6px 14px;
+   border: solid 1px black;
+   background: white;
+    border-radius: 20px;
+
+}
+.box1{
+    margin: 40px 0px 40px 280px;
+    font-size: 40px;
+    font-weight: bold;
+    font-family: sans-serif; 
+    
+   
+}
+.box2{
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+.box{
+    padding: 10px 0px 0px 20px;
+    border: solid 1px black;
+    height: 250px;
+    width: 300px;
+    border-radius: 20px;
+   
+}
+h3{
+    padding: 10px 0px 20px 0px;
+}
+
+.vip {
+    border: solid 1px black;
+    height: 30vh; /* or whatever height you want */
+    width: 65%;
+    margin: 20px auto;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center; 
+    position: relative; 
+}
+
+.vip .btn7 {
+    margin-top: 10px; 
+    padding: 10px 20px; 
+    border: solid 1px black;
+    background: rgb(0, 208, 255);
+    border-radius: 20px;
+}
+
+.vip img{
+    display: inline-block;
+    margin: 0px 0px 0px 30px;
+    height: 200px;
+    width: 200px;
+}
+.b1{
+    padding:20px 0px 0px 50px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+.b2{
+    margin: 150px 0px 0px 40px;
+    border:none;
+    border-radius: 20px;
+    height: 300px;
+    width: 230px;
+}
+.b3{
+    border: none;
+    height: 200px;
+    width: 200px;
+    border-radius: 10px;
+}
+.b2 .btn1{
+    display: inline-block;
+    border: solid 1px black;
+    padding: 1vh 1vw;
+    border-radius: 20px;
+    text-decoration: none;
+    color: black;
+    background-color: rgb(0, 208, 255);
+    margin: 20px 0px 0px 20px;
+}
+.b2 p{
+    margin: 20px 0px 0px 20px;
+}
+.b3.im1 img{
+    height: 200px;
+    width: 200px;
+    border-radius: 20px;
+}
+.b3.im2 img{
+    height: 200px;
+    width: 200px;
+    border-radius: 20px;
+}
+.freq{
+    margin:100px 0px 0px 300px;
+}
+.q1{
+    margin: 20px;
+    padding: 20px 0px 0px 20px;
+    border: solid 1px black;
+    height: 12vh;
+    width: 60%;
+    border-radius: 10px;
+}
+.title
+{
+    border: none;
+    height: 200px;
+    width: 200px;
+    border-radius: 20px;
+    text-align: center;
+}
+.title:hover{
+    box-shadow: 1px 1px 1px 5px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+.banner-card{
+    border: solid  white;
+    height: 65vh;
+    width: 100%;
+    position: relative;
+}
+.banner-card img{
+    height:65vh;
+    width: 100%;
+}
+.banner-text {
+    height: 300px;
+    width: 600px;
+    position: absolute;
+    top: 200px;
+    color: white;
+    padding-left: 50px; 
+    left: 200px;
+}

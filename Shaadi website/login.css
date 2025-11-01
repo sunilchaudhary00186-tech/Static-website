@@ -1,0 +1,61 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    border: solid 1px black;
+    height: 600px;
+    width: 400px;
+    margin: auto;
+    background-color: yellow;
+}
+
+.container h1{
+    margin: 20px;
+    text-align: center;
+}
+.details{
+    border: none;
+    height: 400px;
+    width: 400px;
+    margin: auto;
+    padding: 30px 0px 0px 105px;
+   font-size: large;
+}
+#Mob{
+    border: none;
+    border-radius: 20px;
+    padding: 2vh 2vw;
+}
+#Mob:hover{
+    box-shadow: 1px;
+
+}
+#pass{
+    border-radius: 20px;
+    padding: 2vh 2vw;
+}
+#Log{
+    padding: 20px;
+}
+
+.log{
+    margin: 20px 0px 10px 70px;
+    border-radius: 20px;
+    padding: 1vh 2vw;
+}
+.OTP{
+    margin: 20px 0px 0px 40px;
+    border-radius: 20px;
+    padding: 1vh 2vw;
+}
+hr{
+    width: 200px;
+}
+.log:hover{
+background:linear-gradient(rgb(6, 252, 6));
+}
+.OTP:hover{
+    background: linear-gradient(lightblue);
+}
